@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MarkEm Logistics</title>
+<meta name="description" content="MarkEm Logistics: road freight between Nairobi and Mombasa, Kenya.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&display=swap">
+<style>
+:root{--bg:#fff;--alt:#F3F3F0;--fg:#141414;--mut:#555550;--line:#DDDDD6;--gold:#8A6D2B;--g:#C9A55C;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0E0E0E;--alt:#161616;--fg:#EEECE6;--mut:#A8A59D;--line:#2B2B28;--gold:#C9A55C}}
+:root[data-theme="dark"]{--bg:#0E0E0E;--alt:#161616;--fg:#EEECE6;--mut:#A8A59D;--line:#2B2B28;--gold:#C9A55C}
+html{scroll-padding-top:calc(64px + env(safe-area-inset-top,0px));scroll-behavior:smooth}
+*{box-sizing:border-box;margin:0}
+body{font-family:Jost,system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--fg);line-height:1.6;font-size:17px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:#000;z-index:10}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:11;background:#000;border-bottom:1px solid #2a2a2a}
+.bar{max-width:1080px;margin:auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;color:#C9A55C;text-decoration:none;font-weight:500;letter-spacing:.16em;font-size:15px}
+.brand svg{height:34px;width:48px}
+nav a{color:#E9E6DD;text-decoration:none;margin-left:22px;font-size:15px}
+nav a:hover{color:#C9A55C}
+a:focus-visible{outline:2px solid #C9A55C;outline-offset:3px}
+.hero{background:#000;color:#fff}
+.hero .in{max-width:1080px;margin:auto;padding:72px 20px;display:flex;flex-wrap:wrap;gap:48px;align-items:center;justify-content:space-between}
+.hero h1{font-size:clamp(34px,5vw,56px);line-height:1.1;font-weight:400;max-width:16ch}
+.hero p{color:#BDBAB1;margin-top:18px;max-width:42ch}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-block;padding:13px 24px;border:1px solid #C9A55C;color:#C9A55C;text-decoration:none;font-weight:500}
+.btn.solid{background:#C9A55C;color:#000}
+.lock{text-align:center;flex:0 1 330px;min-width:240px}
+.lock svg{width:100%;max-width:300px;height:auto}
+.rule{width:80px;height:1px;background:#C9A55C;margin:20px auto 16px}
+.lock b{display:block;font-weight:500;font-size:32px;letter-spacing:.3em;margin-right:-.3em;color:#C9A55C}
+.lock span{display:block;color:#C9A55C;font-size:15px;letter-spacing:.45em;margin-right:-.45em;margin-top:6px}
+section{padding:72px 20px}
+.alt{background:var(--alt)}
+.wrap{max-width:1080px;margin:auto}
+h2{font-size:clamp(26px,3.5vw,36px);font-weight:500;line-height:1.2}
+.lead{color:var(--mut);max-width:56ch;margin-top:10px}
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px;margin-top:36px}
+.svc div{border-left:4px solid var(--c);padding:4px 0 4px 18px}
+.svc h3,.why h3{font-size:20px;font-weight:500}
+.svc p,.why p{color:var(--mut);margin-top:6px;font-size:16px}
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin-top:32px;border-top:1px solid var(--line)}
+.why div{padding:22px 24px 0 0}
+.why h3{color:var(--gold)}
+.contact{display:flex;flex-wrap:wrap;gap:40px;margin-top:30px}
+.contact dt{color:var(--mut);font-size:15px}
+.contact dd{font-size:19px;margin-bottom:14px}
+footer{background:#000;color:#9C998F;text-align:center;padding:26px 20px;font-size:14px}
+footer b{color:#C9A55C;font-weight:500}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="mark" viewBox="232 66 218 156"><g transform="translate(-9,0)" fill="none" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"><polyline points="270,200 270,100" stroke="#F28C28"/><polyline points="270,100 320,168" stroke="#E0412F"/><polyline points="320,168 370,96" stroke="#3DB86B"/><polyline points="370,96 370,200" stroke="#1FA6A0"/><polyline points="370,96 430,96" stroke="#3DB86B"/><polyline points="370,148 415,148" stroke="#E0412F"/><polyline points="370,200 422,200" stroke="#F28C28"/><polygon points="252,104 270,76 288,104" fill="#F28C28" stroke="none"/><polygon points="418,184 446,200 418,216" fill="#F28C28" stroke="none"/></g></symbol></svg>
+
+<header><div class="bar">
+<a class="brand" href="#top" aria-label="MarkEm Logistics home"><svg role="img" aria-hidden="true"><use href="#mark"/></svg>MARKEM</a>
+<nav><a href="#services">Services</a><a href="#why">Why us</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="in">
+<div>
+<h1>Freight that arrives when you said it would.</h1>
+<p>MarkEm Logistics moves cargo by road with clear communication from pickup to delivery. Serving Nairobi and Mombasa.</p>
+<div class="btns"><a class="btn solid" href="#contact">Request a quote</a><a class="btn" href="#services">Our services</a></div>
+</div>
+<div class="lock"><svg role="img" aria-label="MarkEm Logistics monogram"><use href="#mark"/></svg><div class="rule"></div><b>MARKEM</b><span>LOGISTICS</span></div>
+</div></div>
+
+<section id="services"><div class="wrap">
+<h2>Our services</h2>
+<p class="lead">Tell us what needs to move between Nairobi and Mombasa. We’ll confirm the truck, the route and the price.</p>
+<div class="svc">
+<div style="--c:#F28C28"><h3>Road freight</h3><p>Cargo moved by road between Nairobi and Mombasa.</p></div>
+<div style="--c:#E0412F"><h3>Flexible load sizes</h3><p>Tell us the size of your load and we’ll find the right truck.</p></div>
+<div style="--c:#3DB86B"><h3>Special requests</h3><p>Need something else? Ask us and we’ll tell you if we can do it.</p></div>
+</div></div></section>
+
+<section id="why" class="alt"><div class="wrap">
+<h2>Why work with us</h2>
+<div class="why">
+<div><h3>Clear communication</h3><p>You know where your cargo is and when it will arrive.</p></div>
+<div><h3>Upfront pricing</h3><p>You get a written quote before the truck moves.</p></div>
+<div><h3>Careful handling</h3><p>Loads are secured and checked before departure.</p></div>
+</div></div></section>
+
+<section id="contact"><div class="wrap">
+<h2>Request a quote</h2>
+<p class="lead">Send us the pickup point, the destination and the type of cargo. We’ll reply with a quote.</p>
+<dl class="contact">
+<div><dt>Email</dt><dd>hello@yourdomain.co.ke</dd></div>
+<div><dt>Phone and WhatsApp</dt><dd>+254 700 000 000</dd></div>
+<div><dt>Location</dt><dd>Nairobi and Mombasa, Kenya</dd></div>
+</dl>
+<div class="btns"><a class="btn solid" href="mailto:hello@yourdomain.co.ke">Email us</a></div>
+</div></section>
+</main>
+
+<footer><b>MarkEm Logistics</b> &nbsp;·&nbsp; Nairobi and Mombasa, Kenya &nbsp;·&nbsp; © 2026 All rights reserved</footer>
+</body>
+</html>
